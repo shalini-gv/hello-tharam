@@ -22,5 +22,5 @@ for number, goal in enumerate(goals, start=1):
     print(f"  {number}. {goal}")
 print()
 print(f"Today's date: {today.strftime('%d %B %Y')}")
-print(f"Days until 5 December 2026: {days_left}")
+print(f"Days until 5th December 2026: {days_left}")
 print("=" * 40)
